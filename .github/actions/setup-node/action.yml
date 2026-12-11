@@ -4,7 +4,7 @@ description: Prepare and install everything for Node.js
 inputs:
   node-version:
     description: Version of Node to use
-    default: 22.x
+    default: 24.x
 
   npm-registry-url:
     description: npm registry url
