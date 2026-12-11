@@ -63,5 +63,5 @@
     "react": "*",
     "react-native": "*"
   },
-  "packageManager": "pnpm@11.7.0"
+  "packageManager": "pnpm@12.29.0"
 }
